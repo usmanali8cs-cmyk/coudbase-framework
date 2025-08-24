@@ -1,0 +1,282 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://framework-1258016615.tcloudbaseapp.com/schema/latest.json",
+  "title": "CloudBase CLI Configuration",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "default": "https://framework-1258016615.tcloudbaseapp.com/schema/latest.json"
+    },
+    "additionalProperties": false,
+    "version": {
+      "type": "string",
+      "description": "version 表示当前配置文件的版本，目前支持的版本号有：\"2.0\"。当 version 字段不存在时，默认当前配置文件为 \"1.0\" 版本。",
+      "enum": ["1.0", "2.0"],
+      "default": "2.0"
+    },
+    "envId": {
+      "type": "string",
+      "description": "envId 代表环境 ID，是环境的唯一标识。"
+    },
+    "region": {
+      "type": "string",
+      "description": "环境所在地域",
+      "default": "ap-shanghai"
+    },
+    "functionRoot": {
+      "type": "string",
+      "description": "云函数函数代码存放的文件夹路径，相对于根目录的路径"
+    },
+    "functions": {
+      "type": "array",
+      "description": "函数配置项组成的数组"
+    },
+    "framework": {
+      "type": "object",
+      "description": "CloudBase Framework 配置项",
+      "required": ["name", "plugins"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[a-zA-Z][a-zA-Z0-9_-]*$",
+          "description": "应用唯一标识，一个账号下最好不要有重名的 name。只支持A-Z a-z 0-9 - 和_",
+          "maxLength": 32,
+          "minLength": 1
+        },
+        "plugins": {
+          "additionalProperties": false,
+          "title": "插件配置",
+          "description": "描述您的应用依赖哪些 CloudBase Framework 插件，以便根据配置来构建和部署您的应用，应用可以使用多个插件，具体插件配置方式参考插件文档。",
+          "minProperties": 1,
+          "default": {
+            "client": {
+              "use": "",
+              "inputs": {}
+            }
+          },
+          "patternProperties": {
+            "^[a-zA-Z0-9\\-]+$": {
+              "$ref": "#/definitions/pluginConfig"
+            }
+          }
+        },
+        "hooks": {
+          "$id": "#HooksConfig",
+          "type": "object",
+          "title": "生命周期",
+          "description": "Framework 1.2.x 版本支持，CloudBase Framework 部署前后的钩子配置，可以在这里自定义应用不同生命周期的执行动作",
+          "examples": [
+            {
+              "preDeploy": {
+                "type": "execCommand",
+                "commands": ["echo 1"]
+              },
+              "postDeploy": {
+                "type": "callFunction",
+                "functions": [
+                  {
+                    "functionName": "function1",
+                    "params": {
+                      "foo": 1
+                    }
+                  },
+                  {
+                    "functionName": "function2",
+                    "params": {
+                      "bar": 2
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "properties": {
+            "preDeploy": {
+              "$id": "#PreDeployHooksConfig",
+              "type": "object",
+              "title": "preDeploy 钩子",
+              "description": "在执行 framework deploy 之前执行的钩子",
+              "default": {},
+              "examples": [
+                {
+                  "type": "execCommand",
+                  "commands": ["echo 1"]
+                }
+              ],
+              "required": ["type", "commands"],
+              "anyOf": [
+                {
+                  "$ref": "#/definitions/hooksExecCommand"
+                }
+              ],
+              "additionalProperties": true
+            },
+            "postDeploy": {
+              "$id": "#PostDeployHooksConfig",
+              "type": "object",
+              "title": "postDeploy 钩子",
+              "description": "在执行 framework deploy 部署资源成功后执行的钩子",
+              "default": {},
+              "anyOf": [
+                {
+                  "$ref": "#/definitions/hooksCallFunction"
+                }
+              ],
+              "additionalProperties": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "required": ["framework"],
+  "definitions": {
+    "pluginConfig": {
+      "$id": "#/definitions/pluginConfig",
+      "anyOf": [
+        {
+          "$ref": "#/definitions/genericPluginConfig"
+        }
+      ],
+      "title": "单个插件配置信息",
+      "required": ["use", "inputs"],
+      "properties": {
+        "use": {
+          "type": "string",
+          "default": "",
+          "minLength": 1,
+          "description": "使用的插件 npm 包名，例如 @cloudbase/framework-plugin-website。支持指定插件版本，例如@cloudbase/framework-plugin-website@1.3.5"
+        },
+        "inputs": {
+          "type": "object",
+          "description": "插件入参配置，不同的插件，支持的入参不同，请查阅对应插件的 README 或者文档"
+        }
+      }
+    },
+    "genericPluginConfig": {
+      "$id": "#/definitions/genericPluginConfig",
+      "type": "object",
+      "properties": {
+        "use": {
+          "type": "string",
+          "default": "",
+          "minLength": 1,
+          "description": "使用的插件 npm 包名，例如 @cloudbase/framework-plugin-website。支持指定插件版本，例如@cloudbase/framework-plugin-website@1.3.5"
+        },
+        "inputs": {
+          "type": "object",
+          "description": "插件入参配置，不同的插件，支持的入参不同，请查阅对应插件的 README 或者文档"
+        }
+      }
+    },
+    "hooksExecCommand": {
+      "$id": "#/definitions/hooksExecCommand",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "类型",
+          "description": "钩子的类型",
+          "default": "execCommand",
+          "examples": ["execCommand"]
+        },
+        "commands": {
+          "type": "array",
+          "description": "要执行的命令行命令",
+          "default": [],
+          "examples": [["echo 1"]],
+          "additionalItems": true,
+          "items": {
+            "anyOf": [
+              {
+                "type": "string",
+                "title": "命令行命令",
+                "default": "",
+                "examples": ["echo 1"]
+              }
+            ]
+          }
+        }
+      }
+    },
+    "hooksCallFunction": {
+      "$id": "#/definitions/hooksCallFunction",
+      "properties": {
+        "type": {
+          "type": "string",
+          "title": "类型",
+          "description": "钩子的类型",
+          "default": "callFunction",
+          "examples": ["callFunction"]
+        },
+        "functions": {
+          "type": "array",
+          "title": "要调用的函数及参数",
+          "default": [],
+          "examples": [
+            [
+              {
+                "functionName": "function1",
+                "params": {
+                  "foo": 1
+                }
+              },
+              {
+                "functionName": "function2",
+                "params": {
+                  "bar": 2
+                }
+              }
+            ]
+          ],
+          "additionalItems": true,
+          "items": {
+            "anyOf": [
+              {
+                "type": "object",
+                "description": "函数名及参数配置",
+                "default": {},
+                "examples": [
+                  {
+                    "functionName": "function1",
+                    "params": {
+                      "foo": 1
+                    }
+                  }
+                ],
+                "required": ["functionName"],
+                "properties": {
+                  "functionName": {
+                    "type": "string",
+                    "title": "云函数的名称",
+                    "default": "",
+                    "examples": ["function1"]
+                  },
+                  "params": {
+                    "type": "object",
+                    "title": "调用函数时的参数",
+                    "description": "JSON类型",
+                    "default": {},
+                    "examples": [
+                      {
+                        "foo": "1"
+                      }
+                    ],
+                    "additionalProperties": false,
+                    "patternProperties": {
+                      "^.+$": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    }
+                  }
+                },
+                "additionalProperties": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

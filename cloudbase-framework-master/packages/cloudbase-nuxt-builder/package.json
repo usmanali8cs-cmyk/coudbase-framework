@@ -1,0 +1,33 @@
+{
+  "name": "@cloudbase/nuxt-builder",
+  "version": "1.9.7",
+  "description": "云开发 CloudBase Nuxt 构建工具",
+  "main": "lib/index.js",
+  "scripts": {
+    "clean": "rm -rf test/project/cloudbase-nuxt-build-*",
+    "test": "node test/index.js",
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "author": "",
+  "license": "Apache-2.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@babel/core": "^7.15.0",
+    "@babel/preset-env": "^7.15.0",
+    "@cloudbase/framework-core": "^1.9.7",
+    "@types/babel-core": "^6.25.7",
+    "@types/fs-extra": "^8.1.0",
+    "archiver": "^5.3.0",
+    "fs-extra": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/archiver": "^5.1.0",
+    "@types/babel__core": "^7.1.15",
+    "@types/node": "^13.13.5",
+    "typescript": "^4.0.5"
+  },
+  "gitHead": "485ceb1d3020e5684eece085d446585fe24164d5"
+}

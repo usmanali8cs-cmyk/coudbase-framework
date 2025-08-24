@@ -1,0 +1,440 @@
+{
+  "files": [
+    "README.md"
+  ],
+  "imageSize": 70,
+  "commit": false,
+  "contributors": [
+    {
+      "login": "binggg",
+      "name": "Booker Zhao",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/7686861?v=4",
+      "profile": "http://bookerzhao.com",
+      "contributions": [
+        "infra",
+        "test",
+        "code",
+        "plugin"
+      ]
+    },
+    {
+      "login": "starkwang",
+      "name": "Weijia Wang",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/10933333?v=4",
+      "profile": "https://twitter.com/_WeijiaWang_",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "chhpt",
+      "name": "hengechang",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/19288423?v=4",
+      "profile": "https://github.com/chhpt",
+      "contributions": [
+        "code",
+        "infra"
+      ]
+    },
+    {
+      "login": "lt5c",
+      "name": "Zijie Zhou",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/9676050?v=4",
+      "profile": "https://github.com/lt5c",
+      "contributions": [
+        "code",
+        "plugin",
+        "talk"
+      ]
+    },
+    {
+      "login": "qinmudi",
+      "name": "erikqin",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/2224413?v=4",
+      "profile": "http://www.qinmudi.cn/",
+      "contributions": [
+        "code",
+        "maintenance",
+        "example"
+      ]
+    },
+    {
+      "login": "shenghanqin",
+      "name": "Hanqin",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/6348297?v=4",
+      "profile": "https://www.xiaoxili.com/",
+      "contributions": [
+        "bug",
+        "example"
+      ]
+    },
+    {
+      "login": "zemzheng",
+      "name": "Zem",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/650956?v=4",
+      "profile": "https://github.com/zemzheng",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "magentaqin",
+      "name": "magenta",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/30370223?v=4",
+      "profile": "https://github.com/magentaqin",
+      "contributions": [
+        "blog",
+        "code"
+      ]
+    },
+    {
+      "login": "SmartCodeDavid",
+      "name": "TIANXIANG LAN",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/30002112?v=4",
+      "profile": "https://github.com/SmartCodeDavid",
+      "contributions": [
+        "content"
+      ]
+    },
+    {
+      "login": "fanyegong",
+      "name": "liyuanfeng",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/12660343?v=4",
+      "profile": "https://github.com/fanyegong",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "bestony",
+      "name": "白宦成",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/13283837?v=4",
+      "profile": "https://www.ixiqin.com/",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "yiliang114",
+      "name": "易良",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/11473889?v=4",
+      "profile": "https://yiliang.site",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "shryzhang",
+      "name": "Sherry Zhang",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/18062954?v=4",
+      "profile": "https://github.com/shryzhang",
+      "contributions": [
+        "code",
+        "blog"
+      ]
+    },
+    {
+      "login": "Realybig",
+      "name": "RealyBig",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/10878451?v=4",
+      "profile": "https://github.com/Realybig",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "oe",
+      "name": "Saiya",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/1655294?v=4",
+      "profile": "http://evecalm.com",
+      "contributions": [
+        "talk",
+        "bug",
+        "blog"
+      ]
+    },
+    {
+      "login": "mirageql",
+      "name": "mirageql",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/69442876?v=4",
+      "profile": "https://github.com/mirageql",
+      "contributions": [
+        "code",
+        "blog",
+        "example"
+      ]
+    },
+    {
+      "login": "TabSpace",
+      "name": "Tab Liang",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/550449?v=4",
+      "profile": "https://github.com/TabSpace",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "juukee",
+      "name": "juukee",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/28680837?v=4",
+      "profile": "https://github.com/juukee",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "liulinboyi",
+      "name": "Albert Liu",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/41336612?v=4",
+      "profile": "https://blog.heyliubo.top",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "SearchFan",
+      "name": "SearchFan",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/42856891?v=4",
+      "profile": "https://github.com/SearchFan",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "wasfzxt",
+      "name": "Zira",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/48037743?v=4",
+      "profile": "http://a.dnuise.cn",
+      "contributions": [
+        "example",
+        "blog"
+      ]
+    },
+    {
+      "login": "DaZiYuan",
+      "name": "代码抄写狮",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/80653?v=4",
+      "profile": "https://www.mscoder.cn/",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "1377283509",
+      "name": "lichaochao",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/44151817?v=4",
+      "profile": "https://github.com/1377283509",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "MrZhaoCn",
+      "name": "MrZhaoCn",
+      "avatar_url": "https://avatars1.githubusercontent.com/u/18179784?v=4",
+      "profile": "https://github.com/MrZhaoCn",
+      "contributions": [
+        "code",
+        "example"
+      ]
+    },
+    {
+      "login": "xcatliu",
+      "name": "xcatliu",
+      "avatar_url": "https://avatars0.githubusercontent.com/u/5453359?v=4",
+      "profile": "http://xcatliu.com/",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "seymoe",
+      "name": "唐羲",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/25032899?v=4",
+      "profile": "https://github.com/seymoe",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "marschenbiqi",
+      "name": "Life",
+      "avatar_url": "https://avatars3.githubusercontent.com/u/44521251?v=4",
+      "profile": "https://github.com/marschenbiqi",
+      "contributions": [
+        "bug"
+      ]
+    },
+    {
+      "login": "lizheming",
+      "name": "Austin Lee",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/424491?v=4",
+      "profile": "http://imnerd.org",
+      "contributions": [
+        "code",
+        "example"
+      ]
+    },
+    {
+      "login": "imaegoo",
+      "name": "iMaeGoo",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/20182252?v=4",
+      "profile": "https://www.imaegoo.com/",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "Handsomedoggy",
+      "name": "Doggy",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/33211616?v=4",
+      "profile": "https://github.com/Handsomedoggy",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "nasawz",
+      "name": "nasa.wang",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/372910?v=4",
+      "profile": "https://github.com/nasawz",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "pandagis",
+      "name": "pandagis",
+      "avatar_url": "https://avatars2.githubusercontent.com/u/5012180?v=4",
+      "profile": "https://github.com/pandagis",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "beetcb",
+      "name": "beet",
+      "avatar_url": "https://avatars.githubusercontent.com/u/63141491?v=4",
+      "profile": "http://www.beetcb.com",
+      "contributions": [
+        "example",
+        "code",
+        "blog"
+      ]
+    },
+    {
+      "login": "liyupi",
+      "name": "程序员鱼皮",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26037703?v=4",
+      "profile": "https://www.code-nav.cn",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "LanHao0",
+      "name": "LanHao",
+      "avatar_url": "https://avatars.githubusercontent.com/u/14994590?v=4",
+      "profile": "https://lanhaoo.club/",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "manfwh",
+      "name": "manfwh",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23977810?v=4",
+      "profile": "https://github.com/manfwh",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "hal-wang",
+      "name": "H",
+      "avatar_url": "https://avatars.githubusercontent.com/u/39717597?v=4",
+      "profile": "https://blog.hal.wang",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "webpoin",
+      "name": "二鸟",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5368822?v=4",
+      "profile": "https://github.com/webpoin",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "ruibaby",
+      "name": "Ryan Wang",
+      "avatar_url": "https://avatars.githubusercontent.com/u/21301288?v=4",
+      "profile": "https://ryanc.cc",
+      "contributions": [
+        "example"
+      ]
+    },
+    {
+      "login": "uctoo",
+      "name": "UCToo",
+      "avatar_url": "https://avatars.githubusercontent.com/u/5507211?v=4",
+      "profile": "http://www.uctoo.com",
+      "contributions": [
+        "blog"
+      ]
+    },
+    {
+      "login": "dongyuanxin",
+      "name": "心谭",
+      "avatar_url": "https://avatars.githubusercontent.com/u/26399528?v=4",
+      "profile": "https://xin-tan.com",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "LRCong",
+      "name": "LRCong",
+      "avatar_url": "https://avatars.githubusercontent.com/u/48516864?v=4",
+      "profile": "https://github.com/LRCong",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "Zeyull",
+      "name": "Rin Hoshizora",
+      "avatar_url": "https://avatars.githubusercontent.com/u/50110204?v=4",
+      "profile": "https://github.com/Zeyull",
+      "contributions": [
+        "doc"
+      ]
+    },
+    {
+      "login": "justyouhappy",
+      "name": "justyouhappy",
+      "avatar_url": "https://avatars.githubusercontent.com/u/23497220?v=4",
+      "profile": "https://github.com/justyouhappy",
+      "contributions": [
+        "code"
+      ]
+    },
+    {
+      "login": "yuwuwu",
+      "name": "yuwuwu",
+      "avatar_url": "https://avatars.githubusercontent.com/u/32056526?v=4",
+      "profile": "https://github.com/yuwuwu",
+      "contributions": [
+        "blog"
+      ]
+    }
+  ],
+  "contributorsPerLine": 8,
+  "projectName": "cloudbase-framework",
+  "projectOwner": "Tencent",
+  "repoType": "github",
+  "repoHost": "https://github.com",
+  "skipCi": true
+}

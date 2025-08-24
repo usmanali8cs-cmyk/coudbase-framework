@@ -1,0 +1,58 @@
+pipeline {
+    agent {
+      docker {
+        image 'ccr.ccs.tencentyun.com/cloudbaseframework/cloudbase-framework-runner:1.7.0'
+        reuseNode true
+        args '-v /root/.cloudbase-pnpm-cache:/root/.pnpm-store \
+        -v /root/.cloudbase-yarn-cache:/usr/local/share/.cache/yarn/v6 \
+        -v /root/.cloudbase-npm-cache:/root/.npm'
+      }
+    }
+    stages  {
+        stage("检出 ZIP 包") {
+            when { environment name: 'BUILD_TYPE', value: 'ZIP' }
+            steps {
+                sh '''
+                echo $NODE_ENV
+                mkdir -p /root/cloudbase-workspace
+                curl -fsSL "$CODE_URL_WITH_AUTH" -o code.zip
+                unzip -o code.zip -d /root/cloudbase-workspace
+                '''
+            }
+        }
+        stage("检出代码仓库") {
+            when { environment name: 'BUILD_TYPE', value: 'CODE_REPO' }
+            steps {
+                sh '''
+                cd /root
+                git clone --depth 1 --branch "$CODE_REF" "$CODE_URL_WITH_AUTH" cloudbase-workspace
+                '''
+            }
+        }
+        stage("登录") {
+            steps {
+                sh '''
+                # 使用临时密钥登录
+                cloudbase login --apiKeyId "$API_SECRET_ID"  --apiKey "$API_SECRET_KEY" --token "$API_TOKEN"
+                '''
+            }
+        }
+         stage("构建") {
+            steps {
+                sh '''
+                cd /root/cloudbase-workspace
+                cd "$PROJ_DIR"
+                CI=true cloudbase framework deploy -e "$ENV_ID" --verbose
+                '''
+            }
+        }
+    }
+    post {
+        // 构建结束时的操作
+        always {
+           sh '''
+           # cloudbase logout
+           '''
+        }
+    }
+}

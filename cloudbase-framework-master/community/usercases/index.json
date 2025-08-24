@@ -1,0 +1,164 @@
+[
+  {
+    "name": "企业微信",
+    "link": "https://work.weixin.qq.com/",
+    "repo": "",
+    "logo": "https://main.qcloudimg.com/raw/594c677f67fa352a1b0c73cdc31c88f1.jpg"
+  },
+  {
+    "name": "腾讯直播",
+    "link": "https://ilive.qq.com/",
+    "repo": "",
+    "logo": "https://nowpic.gtimg.com/feeds_pic/ajNVdqHZLLCSibq1Mbc4x7v3q63wjgXdKJUbUuynLCj1RUbuu0yOvdw/"
+  },
+  {
+    "name": "腾讯云微搭低代码平台",
+    "link": "https://cloud.tencent.com/product/lowcode",
+    "repo": "",
+    "logo": "https://main.qcloudimg.com/raw/fe8883203548358b9a337bc07723796b.png"
+  },
+  {
+    "name": "腾讯云开源应用中心",
+    "link": "https://app.cloud.tencent.com/",
+    "repo": "",
+    "logo": "https://main.qcloudimg.com/raw/5d1e69047b5e63d1d858447a43871045.png"
+  },
+  {
+    "name": "心悦俱乐部",
+    "link": "https://xinyue.qq.com/",
+    "repo": "",
+    "logo": "https://main.qcloudimg.com/raw/5f4bc0fc5cb7525baf6b43732e0389c8.png"
+  },
+  {
+    "name": "健康码",
+    "link": "https://cloud.tencent.com/",
+    "repo": "",
+    "logo": "https://main.qcloudimg.com/raw/715269aa213967150d4508a5fe81d666.png"
+  },
+  {
+    "name": "CloudBase CMS",
+    "link": "https://cms-demo-1252710547.tcloudbaseapp.com/#/login",
+    "repo": "https://github.com/TencentCloudBase/cloudbase-extension-cms",
+    "logo": ""
+  },
+  {
+    "name": "Hi头像",
+    "link": "https://face.xiaoxili.com",
+    "repo": "https://github.com/hi-our/hi-face",
+    "logo": "https://image-hosting.xiaoxili.com/img/img/20200920/eca5f4fa2f7f5512fe236d5dfd05f1c0-b879e7.jpg"
+  },
+  {
+    "name": "CloudBase TodoList",
+    "link": "https://acc.cloudbase.vip/todo",
+    "repo": "https://github.com/TCloudBase/WEB-TodoList-framework",
+    "logo": ""
+  },
+  {
+    "name": "ShowMess实时弹幕",
+    "link": "https://f.cloudbase.vip",
+    "repo": "https://github.com/TCloudBase/WXAPP-WEB-ShowMess",
+    "logo": ""
+  },
+  {
+    "name": "校拍",
+    "link": "",
+    "repo": "https://github.com/1377283509/CampusShooting",
+    "logo": "https://gitee.com/cc_li/images/raw/master/2020/11/04/221549.jpeg"
+  },
+  {
+    "name": "Pagic",
+    "link": "",
+    "repo": "https://github.com/xcatliu/pagic",
+    "logo": "https://pagic.org/assets/pagic_logo.png"
+  },
+  {
+    "name": "衣科官网",
+    "link": "https://www.hzecool.com/",
+    "repo": "",
+    "logo": ""
+  },
+  {
+    "name": "Twikoo 评论",
+    "link": "https://twikoo.js.org/",
+    "repo": "https://github.com/imaegoo/twikoo",
+    "logo": "https://696d-imaegoo-16fe3d-1252243992.tcb.qcloud.la/logo/twikoo.png"
+  },
+  {
+    "name": "实时地震",
+    "link": "",
+    "repo": "",
+    "logo": "https://6f6e-one-f81300-1255396116.tcb.qcloud.la/quake_qr.jpg"
+  },
+  {
+    "name": "可道云网盘",
+    "link": "",
+    "repo": "https://github.com/Handsomedoggy/KodExplorer",
+    "logo": "https://github.com/Handsomedoggy/KodExplorer/blob/master/logo.png"
+  },
+  {
+    "name": "NiceUp",
+    "link": "https://nice-9goo8zpofac7bee9-1304765945.tcloudbaseapp.com/docs/",
+    "repo": "https://github.com/nasawz/niceup",
+    "logo": "https://md-1256312109.cos.ap-beijing.myqcloud.com/uPic/Group.svg"
+  },
+  {
+    "name": "道德文章",
+    "link": "https://daodewenzhang.cn",
+    "repo": "",
+    "logo": "https://daodewenzhang.cn/img/ic_launcher.png"
+  },
+  {
+    "name": "OneDrive 图床",
+    "link": "https://sosf.beetcb.com/?path=/demo.svg",
+    "repo": "https://github.com/beetcb/sosf",
+    "logo": ""
+  },
+  {
+    "name": "Waline 评论系统",
+    "link": "https://waline.js.org/",
+    "repo": "https://github.com/lizheming/waline",
+    "logo": "https://cdn.jsdelivr.net/gh/lizheming/waline/assets/waline.png"
+  },
+  {
+    "name": "编程主页",
+    "link": "https://home.code-nav.cn",
+    "repo": "https://github.com/liyupi/code-nav/tree/master/code-nav-home",
+    "logo": "https://636f-codenav-8grj8px727565176-1256524210.tcb.qcloud.la/img/1610686940692-logo.3c8859f8.png"
+  },
+  {
+    "name": "全球空气质量监测可视化",
+    "link": "http://worldair.lanhaoo.club/",
+    "repo": "https://github.com/LanHao0/cloudbase-global-aqi-visualize",
+    "logo": "https://github.com/LanHao0/cloudbase-global-aqi-visualize/blob/master/worldAir.png"
+  },
+  {
+    "name": "cloudbase-access",
+    "link": "",
+    "repo": "https://github.com/hal-wang/cloudbase-access",
+    "logo": "https://raw.githubusercontent.com/hal-wang/cloudbase-access/main/logo.png"
+  },
+  {
+    "name": "腾讯教育官网",
+    "link": "https://edu.tencent.com/",
+    "repo": "",
+    "logo": "https://edu.tencent.com/favicon.ico"
+  },
+   {
+    "name": "巨应壁纸",
+    "link": "https://livewallpaper.giantapp.cn/",
+    "repo": "https://github.com/giant-app/LiveWallpaper",
+    "logo": "https://avatars.githubusercontent.com/u/46509523?s=200&v=4"
+  },
+   {
+    "name": "Halo",
+    "link": "https://halo-3g3qa0vw9c69d2f6-1252930343.ap-shanghai.app.tcloudbase.com",
+    "repo": "https://github.com/halo-dev/tencent-cloudbase-halo",
+    "logo": "https://github.com/halo-dev/tencent-cloudbase-halo/raw/master/logo.png"
+  },
+   {
+    "name": "兰空图床",
+    "link": "https://tc.southbaa.com",
+    "repo": "https://github.com/wisp-x/lsky-pro",
+    "logo": "https://raw.githubusercontent.com/wisp-x/lsky-pro/master/public/static/app/images/logo.png"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    // Always include these settings
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": false,
+    // These settings are totally up to you
+    "esModuleInterop": true,
+    "target": "es2015",
+    "lib": ["ES6", "ScriptHost"],
+    "module": "commonjs",
+    "skipLibCheck": true,
+    "strict": true
+  }
+}
